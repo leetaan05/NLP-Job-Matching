@@ -1,6 +1,6 @@
 # NLP Job Matching
 
-Đồ án xử lý ngôn ngữ tự nhiên (NLP) cho bài toán phân tích tin tuyển dụng và gợi ý việc làm dựa trên kỹ năng. Giao diện Streamlit nhận mô tả công việc hoặc nội dung hồ sơ dưới dạng văn bản.
+ xử lý ngôn ngữ tự nhiên (NLP) cho bài toán phân tích tin tuyển dụng và gợi ý việc làm dựa trên kỹ năng. Giao diện Streamlit nhận mô tả công việc hoặc nội dung hồ sơ dưới dạng văn bản.
 
 | Thành phần | Kỹ thuật |
 | --- | --- |
